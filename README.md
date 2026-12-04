@@ -7,3 +7,9 @@ Contributions are encouraged, but not required, to follow the templates in the /
 ## Earthscope GeoLab
 
 Earthscope's JupyterHub environment is available at [GeoLab](https://earthscope.org/data/geolab).
+
+## License
+
+The contents of this repository are released under the [MIT License](LICENSE), except for third-party code that
+keeps its own license. The IRIS GMV toolkit in `ground_motion_visualization/gmv/` is under the GNU (L)GPL v3; see
+its `LICENSE` file and [ground_motion_visualization/README.md](ground_motion_visualization/README.md#license).

@@ -1,0 +1,23 @@
+# Conda environment for gmv_ground_motion_example.ipynb, for running OUTSIDE GeoLab.
+# In GeoLab (geolab-base image) you need nothing extra: the notebook installs Basemap itself.
+#   conda env create -f environment.yml
+#   conda activate gmv-geolab
+name: gmv-geolab
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  # seismology: FDSN clients, response removal, TauP travel times
+  - obspy>=1.4
+  - numpy
+  - scipy
+  # plotting and maps (the gmv toolkit draws its maps with Basemap)
+  - matplotlib>=3.7
+  - basemap>=1.4
+  - basemap-data
+  - pillow
+  # writes the MP4 movie
+  - ffmpeg
+  # notebook runtime
+  - jupyterlab
+  - ipykernel

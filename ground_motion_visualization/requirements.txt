@@ -1,0 +1,21 @@
+# pip requirements for gmv_ground_motion_example.ipynb (Python 3.10-3.12), for a fresh environment OUTSIDE GeoLab.
+# Do not install this in GeoLab's geolab-base image: basemap's pins would downgrade numpy/matplotlib there.
+#   python -m venv .venv && source .venv/bin/activate
+#   pip install -r requirements.txt
+
+# seismology: FDSN clients, response removal, TauP travel times
+obspy>=1.4
+numpy
+scipy
+
+# plotting and maps (the gmv toolkit draws its maps with Basemap)
+matplotlib>=3.7
+basemap>=1.4
+pillow
+
+# ffmpeg binary for writing the MP4; the notebook uses it when no system ffmpeg is on PATH
+imageio-ffmpeg
+
+# notebook runtime
+jupyterlab
+ipykernel
